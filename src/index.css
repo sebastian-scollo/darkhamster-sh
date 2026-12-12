@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme {
+  /* Ciruela / violeta del logo */
+  --color-violet-50:  #F3EEF7;
+  --color-violet-100: #E6DCEF;
+  --color-violet-200: #CBB8DC;
+  --color-violet-300: #A88CC4;
+  --color-violet-400: #82649F;
+  --color-violet-500: #624780;
+  --color-violet-600: #4A3266;
+  --color-violet-700: #382550;
+  --color-violet-800: #281A3B;
+  --color-violet-900: #1E1230;
+  --color-violet-950: #140A20;
+
+  /* Oro del logo (reemplaza al amber) */
+  --color-amber-100: #F3E7C8;
+  --color-amber-200: #E8D49A;
+  --color-amber-300: #DCC06A;
+  --color-amber-400: #C29B45;
+  --color-amber-500: #B0882F;
+  --color-amber-600: #8F6E24;
+  --color-amber-700: #6E551C;
+  --color-amber-800: #4D3B14;
+  --color-amber-900: #2E230C;
+
+  /* Crema para textos sobre oscuro */
+  --color-cream: #EFE4C8;
+}
