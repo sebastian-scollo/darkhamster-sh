@@ -15,7 +15,7 @@ export default function Footer() {
             </div>
           </div>
           <div className="flex gap-6 text-sm">
-            <a href="https://wa.me/5491134498668" className="hover:text-amber-300 transition-colors">WhatsApp</a>
+            <a href="https://wa.me/5491121930995" className="hover:text-amber-300 transition-colors">WhatsApp</a>
             <a href="https://instagram.com" className="hover:text-amber-300 transition-colors">Instagram</a> 
             <a href="mailto:hola@darkhamster.com" className="hover:text-amber-300 transition-colors">Email</a>
           </div>
